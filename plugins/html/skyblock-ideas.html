@@ -14,7 +14,9 @@
 <body>
 <div id="fi-boot">✦ 正在生成空岛…</div>
 <!--
-  DBP-HUB HTML 插件（iframe 模式）入口。
+  DBP-HUB HTML 插件入口 —— 注册表必须是 renderMode: "iframe"，
+  ❗ 千万不要改成 inline：核心 JS 会接管整个文档，把顶栏/侧栏清空。
+  标题由主页顶栏显示（来自 js/plugins.json 的 title），这里不写任何导航栏。
   标题由主页顶栏显示（来自 js/plugins.json 的 title），这里不写任何导航栏。
   改 API 地址只需改下面 data-api，不用动 700KB 的 JS 核心。
 -->
